@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ExampleScrolling"
 include(":app")
- 
+include(":myapplication")
